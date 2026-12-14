@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <head>
      <title>Registration Form</title>
-     <link rel="stylesheet" href="css/bootstrap.css">
+     <link rel="stylesheet" href="bootstrap.css">
 </head>
 
 <body>
